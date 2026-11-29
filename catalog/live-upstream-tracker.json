@@ -1,6 +1,6 @@
 {
   "schema": "awesome-os.live-upstream-tracker.v1",
-  "checkedAt": "2026-11-28T12:50:14.492Z",
+  "checkedAt": "2026-11-29T13:07:25.245Z",
   "totalTracked": 68,
   "bumpedCount": 1,
   "libraries": [
@@ -16,10 +16,10 @@
     {
       "pkg": "limine",
       "repo": "limine-bootloader/limine",
-      "upstreamTag": "v12.11.2",
-      "upstreamVersion": "12.11.2",
-      "previousV11": "12.11.1",
-      "currentV11": "12.11.2",
+      "upstreamTag": "v12.11.3",
+      "upstreamVersion": "12.11.3",
+      "previousV11": "12.11.2",
+      "currentV11": "12.11.3",
       "bumped": true
     },
     {
