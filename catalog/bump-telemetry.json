@@ -1,18 +1,27 @@
 {
   "schema": "awesome-os.gravity-bump-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-11-29T13:08:05.453Z",
+  "generatedAt": "2026-11-30T15:06:26.959Z",
   "dampingFactor": 0.65,
   "totalTracked": 68,
-  "bumpedCount": 1,
+  "bumpedCount": 2,
   "bumpedLibraries": [
     {
-      "pkg": "limine",
-      "repo": "limine-bootloader/limine",
-      "upstreamTag": "v12.11.3",
-      "upstreamVersion": "12.11.3",
-      "previousV11": "12.11.2",
-      "currentV11": "12.11.3",
+      "pkg": "simdutf",
+      "repo": "simdutf/simdutf",
+      "upstreamTag": "v9.5.1",
+      "upstreamVersion": "9.5.1",
+      "previousV11": "9.5.0",
+      "currentV11": "9.5.1",
+      "bumped": true
+    },
+    {
+      "pkg": "vips",
+      "repo": "libvips/libvips",
+      "upstreamTag": "v8.19.0",
+      "upstreamVersion": "8.19.0",
+      "previousV11": "8.18.8",
+      "currentV11": "8.19.0",
       "bumped": true
     }
   ],
@@ -21,9 +30,9 @@
     "totalLadybirdDeps": 49,
     "coveredInV11": 34,
     "overlapPercent": 69.39,
-    "raisedFromV11": 18,
+    "raisedFromV11": 19,
     "raisedFromLadybird": 0,
-    "equalAtMax": 16,
+    "equalAtMax": 15,
     "ladybirdCustomPins": 15
   }
 }
