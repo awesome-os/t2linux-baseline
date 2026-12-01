@@ -11107,7 +11107,7 @@
     {
       "name": "fast_float",
       "category": "develop",
-      "version": "8.4.0",
+      "version": "9.0.0",
       "license": "APL MIT",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -22612,7 +22612,7 @@
     {
       "name": "libdeflate",
       "category": "archiver",
-      "version": "1.26",
+      "version": "1.27",
       "license": "OpenSource",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -26298,7 +26298,7 @@
     {
       "name": "libsdl3",
       "category": "graphic",
-      "version": "3.4.20",
+      "version": "3.4.22",
       "license": "ZLIB",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -30321,7 +30321,7 @@
     {
       "name": "mimalloc",
       "category": "develop",
-      "version": "3.7.1",
+      "version": "3.7.2",
       "license": "MIT",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -34078,7 +34078,7 @@
     {
       "name": "openssl",
       "category": "security",
-      "version": "4.1.0",
+      "version": "4.1.1",
       "license": "OpenSource",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -49134,7 +49134,7 @@
     {
       "name": "woff2",
       "category": "fonts",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "license": "MIT",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -51103,7 +51103,7 @@
       "v11TreeUri": "cas://v11/trees/librdkafka@2.16.0"
     }
   ],
-  "maxPinBumpedAt": "2026-11-30T15:05:33.119Z",
-  "liveUpstreamSyncedAt": "2026-11-30T15:05:33.002Z",
+  "maxPinBumpedAt": "2026-12-01T22:25:32.291Z",
+  "liveUpstreamSyncedAt": "2026-12-01T22:25:32.214Z",
   "tarballReplacementAt": "2026-11-26T09:25:11.700Z"
 }
