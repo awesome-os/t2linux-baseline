@@ -13506,7 +13506,7 @@
     {
       "name": "glslang",
       "category": "develop",
-      "version": "16.6.0",
+      "version": "16.7.0",
       "license": "BSD",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -51103,7 +51103,7 @@
       "v11TreeUri": "cas://v11/trees/librdkafka@2.16.0"
     }
   ],
-  "maxPinBumpedAt": "2026-12-01T22:25:32.291Z",
-  "liveUpstreamSyncedAt": "2026-12-01T22:25:32.214Z",
+  "maxPinBumpedAt": "2026-12-03T03:35:49.292Z",
+  "liveUpstreamSyncedAt": "2026-12-03T03:35:49.192Z",
   "tarballReplacementAt": "2026-11-26T09:25:11.700Z"
 }

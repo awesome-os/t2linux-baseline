@@ -1,8 +1,8 @@
 {
   "schema": "awesome-os.live-upstream-tracker.v1",
-  "checkedAt": "2026-12-01T22:25:32.219Z",
+  "checkedAt": "2026-12-03T03:35:49.199Z",
   "totalTracked": 68,
-  "bumpedCount": 6,
+  "bumpedCount": 1,
   "libraries": [
     {
       "pkg": "linux",
@@ -36,9 +36,9 @@
       "repo": "openssl/openssl",
       "upstreamTag": "openssl-4.1.1",
       "upstreamVersion": "4.1.1",
-      "previousV11": "4.1.0",
+      "previousV11": "4.1.1",
       "currentV11": "4.1.1",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "mbedtls",
@@ -99,9 +99,9 @@
       "repo": "ebiggers/libdeflate",
       "upstreamTag": "v1.27",
       "upstreamVersion": "1.27",
-      "previousV11": "1.26",
+      "previousV11": "1.27",
       "currentV11": "1.27",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "libarchive",
@@ -117,9 +117,9 @@
       "repo": "microsoft/mimalloc",
       "upstreamTag": "v3.7.2",
       "upstreamVersion": "3.7.2",
-      "previousV11": "3.7.1",
+      "previousV11": "3.7.2",
       "currentV11": "3.7.2",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "liburing",
@@ -234,9 +234,9 @@
       "repo": "fastfloat/fast_float",
       "upstreamTag": "v9.0.0",
       "upstreamVersion": "9.0.0",
-      "previousV11": "8.4.0",
+      "previousV11": "9.0.0",
       "currentV11": "9.0.0",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "re2",
@@ -360,9 +360,9 @@
       "repo": "google/woff2",
       "upstreamTag": "v1.0.3",
       "upstreamVersion": "1.0.3",
-      "previousV11": "1.0.2",
+      "previousV11": "1.0.3",
       "currentV11": "1.0.3",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "vips",
@@ -394,20 +394,20 @@
     {
       "pkg": "glslang",
       "repo": "KhronosGroup/glslang",
-      "upstreamTag": "16.6.0",
-      "upstreamVersion": "16.6.0",
+      "upstreamTag": "16.7.0",
+      "upstreamVersion": "16.7.0",
       "previousV11": "16.6.0",
-      "currentV11": "16.6.0",
-      "bumped": false
+      "currentV11": "16.7.0",
+      "bumped": true
     },
     {
       "pkg": "libsdl3",
       "repo": "libsdl-org/SDL",
       "upstreamTag": "release-3.4.22",
       "upstreamVersion": "3.4.22",
-      "previousV11": "3.4.20",
+      "previousV11": "3.4.22",
       "currentV11": "3.4.22",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "libpng",
@@ -484,7 +484,7 @@
     {
       "pkg": "cutlass",
       "repo": "NVIDIA/cutlass",
-      "upstreamTag": "v4.9.0dev",
+      "upstreamTag": "v4.9.0",
       "upstreamVersion": "4.9.0",
       "previousV11": null,
       "currentV11": null,
