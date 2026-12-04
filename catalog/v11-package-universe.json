@@ -27943,7 +27943,7 @@
     {
       "name": "llhttp",
       "category": "develop",
-      "version": "9.4.4",
+      "version": "9.5.0",
       "license": "MIT",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -42742,7 +42742,7 @@
     {
       "name": "simdjson",
       "category": "textproc",
-      "version": "5.3.0",
+      "version": "5.4.0",
       "license": "APL",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -43919,7 +43919,7 @@
     {
       "name": "spirv-tools",
       "category": "develop",
-      "version": "2026.4",
+      "version": "2026.5",
       "license": "GPL3",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -48258,7 +48258,7 @@
     {
       "name": "vulkan-headers",
       "category": "develop",
-      "version": "1.4.369",
+      "version": "1.4.370",
       "license": "OpenSource",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -51103,7 +51103,7 @@
       "v11TreeUri": "cas://v11/trees/librdkafka@2.16.0"
     }
   ],
-  "maxPinBumpedAt": "2026-12-03T03:35:49.292Z",
-  "liveUpstreamSyncedAt": "2026-12-03T03:35:49.192Z",
+  "maxPinBumpedAt": "2026-12-04T05:04:36.752Z",
+  "liveUpstreamSyncedAt": "2026-12-04T05:04:36.677Z",
   "tarballReplacementAt": "2026-11-26T09:25:11.700Z"
 }

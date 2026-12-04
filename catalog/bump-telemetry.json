@@ -1,18 +1,45 @@
 {
   "schema": "awesome-os.gravity-bump-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-03T03:36:25.345Z",
+  "generatedAt": "2026-12-04T05:05:07.488Z",
   "dampingFactor": 0.65,
   "totalTracked": 68,
-  "bumpedCount": 1,
+  "bumpedCount": 4,
   "bumpedLibraries": [
     {
-      "pkg": "glslang",
-      "repo": "KhronosGroup/glslang",
-      "upstreamTag": "16.7.0",
-      "upstreamVersion": "16.7.0",
-      "previousV11": "16.6.0",
-      "currentV11": "16.7.0",
+      "pkg": "llhttp",
+      "repo": "nodejs/llhttp",
+      "upstreamTag": "release/v9.5.0",
+      "upstreamVersion": "9.5.0",
+      "previousV11": "9.4.4",
+      "currentV11": "9.5.0",
+      "bumped": true
+    },
+    {
+      "pkg": "simdjson",
+      "repo": "simdjson/simdjson",
+      "upstreamTag": "v5.4.0",
+      "upstreamVersion": "5.4.0",
+      "previousV11": "5.3.0",
+      "currentV11": "5.4.0",
+      "bumped": true
+    },
+    {
+      "pkg": "vulkan-headers",
+      "repo": "KhronosGroup/Vulkan-Headers",
+      "upstreamTag": "v1.4.370",
+      "upstreamVersion": "1.4.370",
+      "previousV11": "1.4.369",
+      "currentV11": "1.4.370",
+      "bumped": true
+    },
+    {
+      "pkg": "spirv-tools",
+      "repo": "KhronosGroup/SPIRV-Tools",
+      "upstreamTag": "v2026.5",
+      "upstreamVersion": "2026.5",
+      "previousV11": "2026.4",
+      "currentV11": "2026.5",
       "bumped": true
     }
   ],
