@@ -23105,7 +23105,7 @@
     {
       "name": "libffi",
       "category": "develop",
-      "version": "3.8.2",
+      "version": "3.8.3",
       "license": "MIT",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -48271,7 +48271,7 @@
     {
       "name": "vulkan-loader",
       "category": "develop",
-      "version": "1.4.369",
+      "version": "1.4.370",
       "license": "OpenSource",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -51103,7 +51103,7 @@
       "v11TreeUri": "cas://v11/trees/librdkafka@2.16.0"
     }
   ],
-  "maxPinBumpedAt": "2026-12-04T05:04:36.752Z",
-  "liveUpstreamSyncedAt": "2026-12-04T05:04:36.677Z",
+  "maxPinBumpedAt": "2026-12-05T13:08:29.262Z",
+  "liveUpstreamSyncedAt": "2026-12-05T13:08:29.141Z",
   "tarballReplacementAt": "2026-11-26T09:25:11.700Z"
 }

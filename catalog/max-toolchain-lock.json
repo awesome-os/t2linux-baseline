@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.max-toolchain-lock.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-04T05:05:07.440Z",
+  "generatedAt": "2026-12-05T13:08:54.664Z",
   "totalToolchains": 26,
   "resolvedCount": 26,
   "toolchains": [
@@ -53,15 +53,15 @@
       "name": "pnpm",
       "ecosystemGroup": "js-ts",
       "repo": "pnpm/pnpm",
-      "upstreamTag": "v12.26.0",
-      "maxVersion": "12.26.0",
-      "maxStable": "12.26.0",
-      "stableTag": "v12.26.0",
-      "stableCommit": "efe9d4f9042f73c46217a1810ea246d625d670c1",
-      "stableTree": "4244835cee437b523cf3396a0ced7b1154b84262",
-      "maxUpstream": "12.26.0",
-      "upstreamLatestTag": "v12.26.0",
-      "source": "github-release"
+      "upstreamTag": "v12.27.0",
+      "maxVersion": "12.27.0",
+      "maxStable": "12.27.0",
+      "stableTag": "v12.27.0",
+      "stableCommit": "546ed59ffc0bff899c54556f5a57d5bef080d3b1",
+      "stableTree": "870c7336e6018a3f981d20a0379fc4d406ee149e",
+      "maxUpstream": "12.27.0",
+      "upstreamLatestTag": "v12.27.0",
+      "source": "github-tags"
     },
     {
       "name": "typescript",
@@ -73,10 +73,10 @@
       "stableTag": "v7.0.2",
       "stableCommit": "1e4744d68260a7cb91b62b12edc3f6a2187faaf1",
       "stableTree": "c8b97a62cc1c891050b8cbc75034ae0c5ab38890",
-      "maxUpstream": "7.1-beta",
-      "upstreamLatestTag": "v7.1-beta",
-      "maxUpstreamCommit": "3e9236361fa97a9e6c685f4833ac457ae2d8c50a",
-      "maxUpstreamTree": "2a322d5d8eefb3b2f295c5ed6398de7237f6249a",
+      "maxUpstream": "7.1-rc",
+      "upstreamLatestTag": "v7.1-rc",
+      "maxUpstreamCommit": "75280642094620aaa7fa01077be1f456d0178655",
+      "maxUpstreamTree": "783d8756d46f10f46313fcf2dda95770a01f4654",
       "source": "github-release"
     },
     {
@@ -211,14 +211,14 @@
       "name": "uv",
       "ecosystemGroup": "systems-native",
       "repo": "astral-sh/uv",
-      "upstreamTag": "0.13.12",
-      "maxVersion": "0.13.12",
-      "maxStable": "0.13.12",
-      "stableTag": "0.13.12",
-      "stableCommit": "093e301bd35d6fa65f4d3498389c8b13478cdd72",
-      "stableTree": "7e75117e7df279b311c6a8e41f34632246459944",
-      "maxUpstream": "0.13.12",
-      "upstreamLatestTag": "0.13.12",
+      "upstreamTag": "0.13.13",
+      "maxVersion": "0.13.13",
+      "maxStable": "0.13.13",
+      "stableTag": "0.13.13",
+      "stableCommit": "f213d1e48907decaf429002021f5f8a0c282c074",
+      "stableTree": "2bdcc6e1736d926ddbb1e5c89efa7124552a938d",
+      "maxUpstream": "0.13.13",
+      "upstreamLatestTag": "0.13.13",
       "source": "github-release"
     },
     {
@@ -375,10 +375,10 @@
       "stableTag": "3.14.2",
       "stableCommit": "00891b1a251ec6b56a9819c6e2fedad7a9de5372",
       "stableTree": "91a556dbfbaee280fdf2b545eaf0715fe6a40473",
-      "maxUpstream": "3.15.0-213.0.dev",
-      "upstreamLatestTag": "3.15.0-213.0.dev",
-      "maxUpstreamCommit": "76f7258364189ea222a2a7beb868473c7c16b420",
-      "maxUpstreamTree": "431346fe8c11618f293bd6031d86c4a837da34f5",
+      "maxUpstream": "3.15.0-219.0.dev",
+      "upstreamLatestTag": "3.15.0-219.0.dev",
+      "maxUpstreamCommit": "5f35f0a1ae3f26a1c1ca161fb0baebd61423aab3",
+      "maxUpstreamTree": "5b822152aa7d010d6721b922cb4f34c731dfb4c9",
       "source": "github-tags"
     }
   ]

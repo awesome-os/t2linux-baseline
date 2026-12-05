@@ -1,8 +1,8 @@
 {
   "schema": "awesome-os.live-upstream-tracker.v1",
-  "checkedAt": "2026-12-04T05:04:36.682Z",
+  "checkedAt": "2026-12-05T13:08:29.184Z",
   "totalTracked": 68,
-  "bumpedCount": 4,
+  "bumpedCount": 2,
   "libraries": [
     {
       "pkg": "linux",
@@ -133,11 +133,11 @@
     {
       "pkg": "libffi",
       "repo": "libffi/libffi",
-      "upstreamTag": "v3.8.2",
-      "upstreamVersion": "3.8.2",
+      "upstreamTag": "v3.8.3",
+      "upstreamVersion": "3.8.3",
       "previousV11": "3.8.2",
-      "currentV11": "3.8.2",
-      "bumped": false
+      "currentV11": "3.8.3",
+      "bumped": true
     },
     {
       "pkg": "curl",
@@ -189,9 +189,9 @@
       "repo": "nodejs/llhttp",
       "upstreamTag": "release/v9.5.0",
       "upstreamVersion": "9.5.0",
-      "previousV11": "9.4.4",
+      "previousV11": "9.5.0",
       "currentV11": "9.5.0",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "ada",
@@ -216,9 +216,9 @@
       "repo": "simdjson/simdjson",
       "upstreamTag": "v5.4.0",
       "upstreamVersion": "5.4.0",
-      "previousV11": "5.3.0",
+      "previousV11": "5.4.0",
       "currentV11": "5.4.0",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "simdutf",
@@ -378,18 +378,18 @@
       "repo": "KhronosGroup/Vulkan-Headers",
       "upstreamTag": "v1.4.370",
       "upstreamVersion": "1.4.370",
-      "previousV11": "1.4.369",
+      "previousV11": "1.4.370",
       "currentV11": "1.4.370",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "vulkan-loader",
       "repo": "KhronosGroup/Vulkan-Loader",
-      "upstreamTag": "v1.4.369",
-      "upstreamVersion": "1.4.369",
+      "upstreamTag": "v1.4.370",
+      "upstreamVersion": "1.4.370",
       "previousV11": "1.4.369",
-      "currentV11": "1.4.369",
-      "bumped": false
+      "currentV11": "1.4.370",
+      "bumped": true
     },
     {
       "pkg": "glslang",
@@ -540,9 +540,9 @@
       "repo": "KhronosGroup/SPIRV-Tools",
       "upstreamTag": "v2026.5",
       "upstreamVersion": "2026.5",
-      "previousV11": "2026.4",
+      "previousV11": "2026.5",
       "currentV11": "2026.5",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "spirv-headers",
