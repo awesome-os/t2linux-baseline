@@ -1,27 +1,18 @@
 {
   "schema": "awesome-os.gravity-bump-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-05T13:08:54.723Z",
+  "generatedAt": "2026-12-06T13:06:58.221Z",
   "dampingFactor": 0.65,
   "totalTracked": 68,
-  "bumpedCount": 2,
+  "bumpedCount": 1,
   "bumpedLibraries": [
     {
-      "pkg": "libffi",
-      "repo": "libffi/libffi",
-      "upstreamTag": "v3.8.3",
-      "upstreamVersion": "3.8.3",
-      "previousV11": "3.8.2",
-      "currentV11": "3.8.3",
-      "bumped": true
-    },
-    {
-      "pkg": "vulkan-loader",
-      "repo": "KhronosGroup/Vulkan-Loader",
-      "upstreamTag": "v1.4.370",
-      "upstreamVersion": "1.4.370",
-      "previousV11": "1.4.369",
-      "currentV11": "1.4.370",
+      "pkg": "simdjson",
+      "repo": "simdjson/simdjson",
+      "upstreamTag": "v5.4.1",
+      "upstreamVersion": "5.4.1",
+      "previousV11": "5.4.0",
+      "currentV11": "5.4.1",
       "bumped": true
     }
   ],

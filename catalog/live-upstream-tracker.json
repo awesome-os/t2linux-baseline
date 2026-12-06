@@ -1,8 +1,8 @@
 {
   "schema": "awesome-os.live-upstream-tracker.v1",
-  "checkedAt": "2026-12-05T13:08:29.184Z",
+  "checkedAt": "2026-12-06T13:06:16.925Z",
   "totalTracked": 68,
-  "bumpedCount": 2,
+  "bumpedCount": 1,
   "libraries": [
     {
       "pkg": "linux",
@@ -135,9 +135,9 @@
       "repo": "libffi/libffi",
       "upstreamTag": "v3.8.3",
       "upstreamVersion": "3.8.3",
-      "previousV11": "3.8.2",
+      "previousV11": "3.8.3",
       "currentV11": "3.8.3",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "curl",
@@ -214,11 +214,11 @@
     {
       "pkg": "simdjson",
       "repo": "simdjson/simdjson",
-      "upstreamTag": "v5.4.0",
-      "upstreamVersion": "5.4.0",
+      "upstreamTag": "v5.4.1",
+      "upstreamVersion": "5.4.1",
       "previousV11": "5.4.0",
-      "currentV11": "5.4.0",
-      "bumped": false
+      "currentV11": "5.4.1",
+      "bumped": true
     },
     {
       "pkg": "simdutf",
@@ -387,9 +387,9 @@
       "repo": "KhronosGroup/Vulkan-Loader",
       "upstreamTag": "v1.4.370",
       "upstreamVersion": "1.4.370",
-      "previousV11": "1.4.369",
+      "previousV11": "1.4.370",
       "currentV11": "1.4.370",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "glslang",
