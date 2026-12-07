@@ -43939,7 +43939,7 @@
     {
       "name": "sqlite",
       "category": "database",
-      "version": "3.54.1",
+      "version": "3.55.0",
       "license": "PublicDomain",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -51103,7 +51103,7 @@
       "v11TreeUri": "cas://v11/trees/librdkafka@2.16.0"
     }
   ],
-  "maxPinBumpedAt": "2026-12-06T13:06:17.014Z",
-  "liveUpstreamSyncedAt": "2026-12-06T13:06:16.918Z",
+  "maxPinBumpedAt": "2026-12-07T14:56:06.739Z",
+  "liveUpstreamSyncedAt": "2026-12-07T14:56:06.654Z",
   "tarballReplacementAt": "2026-11-26T09:25:11.700Z"
 }

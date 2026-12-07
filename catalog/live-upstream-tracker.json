@@ -1,6 +1,6 @@
 {
   "schema": "awesome-os.live-upstream-tracker.v1",
-  "checkedAt": "2026-12-06T13:06:16.925Z",
+  "checkedAt": "2026-12-07T14:56:06.659Z",
   "totalTracked": 68,
   "bumpedCount": 1,
   "libraries": [
@@ -216,9 +216,9 @@
       "repo": "simdjson/simdjson",
       "upstreamTag": "v5.4.1",
       "upstreamVersion": "5.4.1",
-      "previousV11": "5.4.0",
+      "previousV11": "5.4.1",
       "currentV11": "5.4.1",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "simdutf",
@@ -277,11 +277,11 @@
     {
       "pkg": "sqlite",
       "repo": "sqlite/sqlite",
-      "upstreamTag": "version-3.54.1",
-      "upstreamVersion": "3.54.1",
+      "upstreamTag": "version-3.55.0",
+      "upstreamVersion": "3.55.0",
       "previousV11": "3.54.1",
-      "currentV11": "3.54.1",
-      "bumped": false
+      "currentV11": "3.55.0",
+      "bumped": true
     },
     {
       "pkg": "libxml2",
