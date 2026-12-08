@@ -1,6 +1,6 @@
 {
   "schema": "awesome-os.live-upstream-tracker.v1",
-  "checkedAt": "2026-12-07T14:56:06.659Z",
+  "checkedAt": "2026-12-08T15:19:04.144Z",
   "totalTracked": 68,
   "bumpedCount": 1,
   "libraries": [
@@ -241,11 +241,11 @@
     {
       "pkg": "re2",
       "repo": "google/re2",
-      "upstreamTag": "2025-11-05",
-      "upstreamVersion": "2025-11-05",
+      "upstreamTag": "2026-12-08",
+      "upstreamVersion": "2026-12-08",
       "previousV11": "2025-11-05",
-      "currentV11": "2025-11-05",
-      "bumped": false
+      "currentV11": "2026-12-08",
+      "bumped": true
     },
     {
       "pkg": "md4c",
@@ -279,9 +279,9 @@
       "repo": "sqlite/sqlite",
       "upstreamTag": "version-3.55.0",
       "upstreamVersion": "3.55.0",
-      "previousV11": "3.54.1",
+      "previousV11": "3.55.0",
       "currentV11": "3.55.0",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "libxml2",
