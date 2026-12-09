@@ -7971,7 +7971,7 @@
     {
       "name": "curl",
       "category": "network",
-      "version": "8.23.0",
+      "version": "8.24.0",
       "license": "MIT",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -29421,7 +29421,7 @@
     {
       "name": "mariadb-connector-c",
       "category": "database",
-      "version": "3.4.11",
+      "version": "3.4.12",
       "license": "LGPL",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -36985,7 +36985,7 @@
     {
       "name": "protobuf",
       "category": "develop",
-      "version": "36.2",
+      "version": "37.0",
       "license": "MIT",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -51103,7 +51103,7 @@
       "v11TreeUri": "cas://v11/trees/librdkafka@2.16.0"
     }
   ],
-  "maxPinBumpedAt": "2026-12-08T15:19:04.253Z",
-  "liveUpstreamSyncedAt": "2026-12-08T15:19:04.137Z",
+  "maxPinBumpedAt": "2026-12-09T17:46:06.352Z",
+  "liveUpstreamSyncedAt": "2026-12-09T17:46:06.272Z",
   "tarballReplacementAt": "2026-11-26T09:25:11.700Z"
 }

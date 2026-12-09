@@ -1,18 +1,36 @@
 {
   "schema": "awesome-os.gravity-bump-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-08T15:19:35.707Z",
+  "generatedAt": "2026-12-09T17:46:40.994Z",
   "dampingFactor": 0.65,
   "totalTracked": 68,
-  "bumpedCount": 1,
+  "bumpedCount": 3,
   "bumpedLibraries": [
     {
-      "pkg": "re2",
-      "repo": "google/re2",
-      "upstreamTag": "2026-12-08",
-      "upstreamVersion": "2026-12-08",
-      "previousV11": "2025-11-05",
-      "currentV11": "2026-12-08",
+      "pkg": "curl",
+      "repo": "curl/curl",
+      "upstreamTag": "curl-8_24_0",
+      "upstreamVersion": "8.24.0",
+      "previousV11": "8.23.0",
+      "currentV11": "8.24.0",
+      "bumped": true
+    },
+    {
+      "pkg": "protobuf",
+      "repo": "protocolbuffers/protobuf",
+      "upstreamTag": "v37.0",
+      "upstreamVersion": "37.0",
+      "previousV11": "36.2",
+      "currentV11": "37.0",
+      "bumped": true
+    },
+    {
+      "pkg": "mariadb-connector-c",
+      "repo": "mariadb-corporation/mariadb-connector-c",
+      "upstreamTag": "v3.4.12",
+      "upstreamVersion": "3.4.12",
+      "previousV11": "3.4.11",
+      "currentV11": "3.4.12",
       "bumped": true
     }
   ],
@@ -21,9 +39,9 @@
     "totalLadybirdDeps": 49,
     "coveredInV11": 34,
     "overlapPercent": 69.39,
-    "raisedFromV11": 22,
+    "raisedFromV11": 23,
     "raisedFromLadybird": 0,
-    "equalAtMax": 12,
+    "equalAtMax": 11,
     "ladybirdCustomPins": 15
   }
 }

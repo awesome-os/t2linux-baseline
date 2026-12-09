@@ -1,8 +1,8 @@
 {
   "schema": "awesome-os.live-upstream-tracker.v1",
-  "checkedAt": "2026-12-08T15:19:04.144Z",
+  "checkedAt": "2026-12-09T17:46:06.278Z",
   "totalTracked": 68,
-  "bumpedCount": 1,
+  "bumpedCount": 3,
   "libraries": [
     {
       "pkg": "linux",
@@ -142,11 +142,11 @@
     {
       "pkg": "curl",
       "repo": "curl/curl",
-      "upstreamTag": "curl-8_23_0",
-      "upstreamVersion": "8.23.0",
+      "upstreamTag": "curl-8_24_0",
+      "upstreamVersion": "8.24.0",
       "previousV11": "8.23.0",
-      "currentV11": "8.23.0",
-      "bumped": false
+      "currentV11": "8.24.0",
+      "bumped": true
     },
     {
       "pkg": "nghttp2",
@@ -243,9 +243,9 @@
       "repo": "google/re2",
       "upstreamTag": "2026-12-08",
       "upstreamVersion": "2026-12-08",
-      "previousV11": "2025-11-05",
+      "previousV11": "2026-12-08",
       "currentV11": "2026-12-08",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "md4c",
@@ -259,11 +259,11 @@
     {
       "pkg": "protobuf",
       "repo": "protocolbuffers/protobuf",
-      "upstreamTag": "v36.2",
-      "upstreamVersion": "36.2",
+      "upstreamTag": "v37.0",
+      "upstreamVersion": "37.0",
       "previousV11": "36.2",
-      "currentV11": "36.2",
-      "bumped": false
+      "currentV11": "37.0",
+      "bumped": true
     },
     {
       "pkg": "icu4c",
@@ -331,11 +331,11 @@
     {
       "pkg": "mariadb-connector-c",
       "repo": "mariadb-corporation/mariadb-connector-c",
-      "upstreamTag": "v3.4.11",
-      "upstreamVersion": "3.4.11",
+      "upstreamTag": "v3.4.12",
+      "upstreamVersion": "3.4.12",
       "previousV11": "3.4.11",
-      "currentV11": "3.4.11",
-      "bumped": false
+      "currentV11": "3.4.12",
+      "bumped": true
     },
     {
       "pkg": "freetype",
