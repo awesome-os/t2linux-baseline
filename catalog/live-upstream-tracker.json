@@ -1,8 +1,8 @@
 {
   "schema": "awesome-os.live-upstream-tracker.v1",
-  "checkedAt": "2026-12-09T17:46:06.278Z",
+  "checkedAt": "2026-12-10T19:25:44.543Z",
   "totalTracked": 68,
-  "bumpedCount": 3,
+  "bumpedCount": 0,
   "libraries": [
     {
       "pkg": "linux",
@@ -144,9 +144,9 @@
       "repo": "curl/curl",
       "upstreamTag": "curl-8_24_0",
       "upstreamVersion": "8.24.0",
-      "previousV11": "8.23.0",
+      "previousV11": "8.24.0",
       "currentV11": "8.24.0",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "nghttp2",
@@ -261,9 +261,9 @@
       "repo": "protocolbuffers/protobuf",
       "upstreamTag": "v37.0",
       "upstreamVersion": "37.0",
-      "previousV11": "36.2",
+      "previousV11": "37.0",
       "currentV11": "37.0",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "icu4c",
@@ -333,9 +333,9 @@
       "repo": "mariadb-corporation/mariadb-connector-c",
       "upstreamTag": "v3.4.12",
       "upstreamVersion": "3.4.12",
-      "previousV11": "3.4.11",
+      "previousV11": "3.4.12",
       "currentV11": "3.4.12",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "freetype",

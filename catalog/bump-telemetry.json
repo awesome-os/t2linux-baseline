@@ -1,39 +1,11 @@
 {
   "schema": "awesome-os.gravity-bump-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-09T17:46:40.994Z",
+  "generatedAt": "2026-12-10T19:26:26.341Z",
   "dampingFactor": 0.65,
   "totalTracked": 68,
-  "bumpedCount": 3,
-  "bumpedLibraries": [
-    {
-      "pkg": "curl",
-      "repo": "curl/curl",
-      "upstreamTag": "curl-8_24_0",
-      "upstreamVersion": "8.24.0",
-      "previousV11": "8.23.0",
-      "currentV11": "8.24.0",
-      "bumped": true
-    },
-    {
-      "pkg": "protobuf",
-      "repo": "protocolbuffers/protobuf",
-      "upstreamTag": "v37.0",
-      "upstreamVersion": "37.0",
-      "previousV11": "36.2",
-      "currentV11": "37.0",
-      "bumped": true
-    },
-    {
-      "pkg": "mariadb-connector-c",
-      "repo": "mariadb-corporation/mariadb-connector-c",
-      "upstreamTag": "v3.4.12",
-      "upstreamVersion": "3.4.12",
-      "previousV11": "3.4.11",
-      "currentV11": "3.4.12",
-      "bumped": true
-    }
-  ],
+  "bumpedCount": 0,
+  "bumpedLibraries": [],
   "totalUniversePackages": 5078,
   "maxVersionLockSummary": {
     "totalLadybirdDeps": 49,
