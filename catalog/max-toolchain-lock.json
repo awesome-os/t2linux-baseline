@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.max-toolchain-lock.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-10T19:26:26.291Z",
+  "generatedAt": "2026-12-11T20:38:35.956Z",
   "totalToolchains": 26,
   "resolvedCount": 26,
   "toolchains": [
@@ -59,9 +59,11 @@
       "stableTag": "v12.29.0",
       "stableCommit": "cff245c75d3edaa1f49a7bf036d6289e9848f7c9",
       "stableTree": "bbb37324e9d606d1edb4d0343a075b042cefc01b",
-      "maxUpstream": "12.29.0",
-      "upstreamLatestTag": "v12.29.0",
-      "source": "github-tags"
+      "maxUpstream": "13.0.0-alpha.0",
+      "upstreamLatestTag": "v13.0.0-alpha.0",
+      "maxUpstreamCommit": "2da3d42394b4f709b01708bb50ef1c9da0981405",
+      "maxUpstreamTree": "1fc672215ff34f6e019b698262ed283b9e2f26ff",
+      "source": "github-release"
     },
     {
       "name": "typescript",
@@ -375,10 +377,10 @@
       "stableTag": "3.14.3",
       "stableCommit": "a1c36d80a694895d4174b7229251261d7d524d2d",
       "stableTree": "7901af77d3f5c4e845fca9d544d1cf46dfd775de",
-      "maxUpstream": "3.15.0-242.0.dev",
-      "upstreamLatestTag": "3.15.0-242.0.dev",
-      "maxUpstreamCommit": "de62a8da49b02b56ae2c3d610ac471685f9d2039",
-      "maxUpstreamTree": "6e647187a9dd0962f1c1617cba194234d8f20c56",
+      "maxUpstream": "3.15.0-249.0.dev",
+      "upstreamLatestTag": "3.15.0-249.0.dev",
+      "maxUpstreamCommit": "d58f4353a55b0d17bf650cfd5a85304fdc3b12fb",
+      "maxUpstreamTree": "1ea57559d380088e7e9a965a10a1326ed59239bf",
       "source": "github-tags"
     }
   ]

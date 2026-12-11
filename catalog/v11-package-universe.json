@@ -48258,7 +48258,7 @@
     {
       "name": "vulkan-headers",
       "category": "develop",
-      "version": "1.4.370",
+      "version": "1.4.371",
       "license": "OpenSource",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -48271,7 +48271,7 @@
     {
       "name": "vulkan-loader",
       "category": "develop",
-      "version": "1.4.370",
+      "version": "1.4.371",
       "license": "OpenSource",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -51103,7 +51103,7 @@
       "v11TreeUri": "cas://v11/trees/librdkafka@2.16.0"
     }
   ],
-  "maxPinBumpedAt": "2026-12-10T19:25:44.620Z",
-  "liveUpstreamSyncedAt": "2026-12-10T19:25:44.529Z",
+  "maxPinBumpedAt": "2026-12-11T20:38:09.133Z",
+  "liveUpstreamSyncedAt": "2026-12-11T20:38:09.031Z",
   "tarballReplacementAt": "2026-11-26T09:25:11.700Z"
 }
