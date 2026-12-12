@@ -1,8 +1,8 @@
 {
   "schema": "awesome-os.live-upstream-tracker.v1",
-  "checkedAt": "2026-12-11T20:38:09.037Z",
+  "checkedAt": "2026-12-12T19:25:45.275Z",
   "totalTracked": 68,
-  "bumpedCount": 2,
+  "bumpedCount": 0,
   "libraries": [
     {
       "pkg": "linux",
@@ -378,18 +378,18 @@
       "repo": "KhronosGroup/Vulkan-Headers",
       "upstreamTag": "v1.4.371",
       "upstreamVersion": "1.4.371",
-      "previousV11": "1.4.370",
+      "previousV11": "1.4.371",
       "currentV11": "1.4.371",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "vulkan-loader",
       "repo": "KhronosGroup/Vulkan-Loader",
       "upstreamTag": "v1.4.371",
       "upstreamVersion": "1.4.371",
-      "previousV11": "1.4.370",
+      "previousV11": "1.4.371",
       "currentV11": "1.4.371",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "glslang",
