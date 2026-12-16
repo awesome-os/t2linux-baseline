@@ -1,11 +1,30 @@
 {
   "schema": "awesome-os.gravity-bump-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-14T20:37:25.406Z",
+  "generatedAt": "2026-12-16T00:09:35.266Z",
   "dampingFactor": 0.65,
   "totalTracked": 68,
-  "bumpedCount": 0,
-  "bumpedLibraries": [],
+  "bumpedCount": 2,
+  "bumpedLibraries": [
+    {
+      "pkg": "libgit2",
+      "repo": "libgit2/libgit2",
+      "upstreamTag": "v1.9.8",
+      "upstreamVersion": "1.9.8",
+      "previousV11": "1.9.7",
+      "currentV11": "1.9.8",
+      "bumped": true
+    },
+    {
+      "pkg": "spirv-headers",
+      "repo": "KhronosGroup/SPIRV-Headers",
+      "upstreamTag": "vulkan-sdk-1.4.370.0",
+      "upstreamVersion": "1.4.370.0",
+      "previousV11": "1.4.363.0",
+      "currentV11": "1.4.370.0",
+      "bumped": true
+    }
+  ],
   "totalUniversePackages": 5078,
   "maxVersionLockSummary": {
     "totalLadybirdDeps": 49,

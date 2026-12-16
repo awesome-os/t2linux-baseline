@@ -1,8 +1,8 @@
 {
   "schema": "awesome-os.live-upstream-tracker.v1",
-  "checkedAt": "2026-12-14T20:36:56.456Z",
+  "checkedAt": "2026-12-16T00:09:04.966Z",
   "totalTracked": 68,
-  "bumpedCount": 0,
+  "bumpedCount": 2,
   "libraries": [
     {
       "pkg": "linux",
@@ -313,11 +313,11 @@
     {
       "pkg": "libgit2",
       "repo": "libgit2/libgit2",
-      "upstreamTag": "v1.9.7",
-      "upstreamVersion": "1.9.7",
+      "upstreamTag": "v1.9.8",
+      "upstreamVersion": "1.9.8",
       "previousV11": "1.9.7",
-      "currentV11": "1.9.7",
-      "bumped": false
+      "currentV11": "1.9.8",
+      "bumped": true
     },
     {
       "pkg": "librdkafka",
@@ -493,8 +493,8 @@
     {
       "pkg": "cccl",
       "repo": "NVIDIA/cccl",
-      "upstreamTag": "v3.6.0",
-      "upstreamVersion": "3.6.0",
+      "upstreamTag": "v3.6.1",
+      "upstreamVersion": "3.6.1",
       "previousV11": null,
       "currentV11": null,
       "bumped": false
@@ -547,11 +547,11 @@
     {
       "pkg": "spirv-headers",
       "repo": "KhronosGroup/SPIRV-Headers",
-      "upstreamTag": "vulkan-sdk-1.4.363.0",
-      "upstreamVersion": "1.4.363.0",
+      "upstreamTag": "vulkan-sdk-1.4.370.0",
+      "upstreamVersion": "1.4.370.0",
       "previousV11": "1.4.363.0",
-      "currentV11": "1.4.363.0",
-      "bumped": false
+      "currentV11": "1.4.370.0",
+      "bumped": true
     },
     {
       "pkg": "xdna-driver",

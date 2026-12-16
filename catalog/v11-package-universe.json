@@ -23440,7 +23440,7 @@
     {
       "name": "libgit2",
       "category": "develop",
-      "version": "1.9.7",
+      "version": "1.9.8",
       "license": "GPL",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -43899,7 +43899,7 @@
     {
       "name": "spirv-headers",
       "category": "develop",
-      "version": "1.4.363.0",
+      "version": "1.4.370.0",
       "license": "GPL3",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -51103,7 +51103,7 @@
       "v11TreeUri": "cas://v11/trees/librdkafka@2.16.0"
     }
   ],
-  "maxPinBumpedAt": "2026-12-14T20:36:56.548Z",
-  "liveUpstreamSyncedAt": "2026-12-14T20:36:56.449Z",
+  "maxPinBumpedAt": "2026-12-16T00:09:05.034Z",
+  "liveUpstreamSyncedAt": "2026-12-16T00:09:04.960Z",
   "tarballReplacementAt": "2026-11-26T09:25:11.700Z"
 }
