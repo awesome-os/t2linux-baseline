@@ -1,8 +1,8 @@
 {
   "schema": "awesome-os.live-upstream-tracker.v1",
-  "checkedAt": "2026-12-16T00:09:04.966Z",
+  "checkedAt": "2026-12-16T15:13:53.379Z",
   "totalTracked": 68,
-  "bumpedCount": 2,
+  "bumpedCount": 1,
   "libraries": [
     {
       "pkg": "linux",
@@ -16,11 +16,11 @@
     {
       "pkg": "limine",
       "repo": "limine-bootloader/limine",
-      "upstreamTag": "v12.11.3",
-      "upstreamVersion": "12.11.3",
+      "upstreamTag": "v12.12.0",
+      "upstreamVersion": "12.12.0",
       "previousV11": "12.11.3",
-      "currentV11": "12.11.3",
-      "bumped": false
+      "currentV11": "12.12.0",
+      "bumped": true
     },
     {
       "pkg": "libuv",
@@ -315,9 +315,9 @@
       "repo": "libgit2/libgit2",
       "upstreamTag": "v1.9.8",
       "upstreamVersion": "1.9.8",
-      "previousV11": "1.9.7",
+      "previousV11": "1.9.8",
       "currentV11": "1.9.8",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "librdkafka",
@@ -549,9 +549,9 @@
       "repo": "KhronosGroup/SPIRV-Headers",
       "upstreamTag": "vulkan-sdk-1.4.370.0",
       "upstreamVersion": "1.4.370.0",
-      "previousV11": "1.4.363.0",
+      "previousV11": "1.4.370.0",
       "currentV11": "1.4.370.0",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "xdna-driver",
