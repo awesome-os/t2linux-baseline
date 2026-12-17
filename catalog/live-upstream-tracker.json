@@ -1,6 +1,6 @@
 {
   "schema": "awesome-os.live-upstream-tracker.v1",
-  "checkedAt": "2026-12-16T15:13:53.379Z",
+  "checkedAt": "2026-12-17T10:52:31.328Z",
   "totalTracked": 68,
   "bumpedCount": 1,
   "libraries": [
@@ -18,9 +18,9 @@
       "repo": "limine-bootloader/limine",
       "upstreamTag": "v12.12.0",
       "upstreamVersion": "12.12.0",
-      "previousV11": "12.11.3",
+      "previousV11": "12.12.0",
       "currentV11": "12.12.0",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "libuv",
@@ -232,11 +232,11 @@
     {
       "pkg": "fast_float",
       "repo": "fastfloat/fast_float",
-      "upstreamTag": "v9.0.0",
-      "upstreamVersion": "9.0.0",
+      "upstreamTag": "v9.0.1",
+      "upstreamVersion": "9.0.1",
       "previousV11": "9.0.0",
-      "currentV11": "9.0.0",
-      "bumped": false
+      "currentV11": "9.0.1",
+      "bumped": true
     },
     {
       "pkg": "re2",

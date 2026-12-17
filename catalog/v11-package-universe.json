@@ -11107,7 +11107,7 @@
     {
       "name": "fast_float",
       "category": "develop",
-      "version": "9.0.0",
+      "version": "9.0.1",
       "license": "APL MIT",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -51103,7 +51103,7 @@
       "v11TreeUri": "cas://v11/trees/librdkafka@2.16.0"
     }
   ],
-  "maxPinBumpedAt": "2026-12-16T15:13:53.454Z",
-  "liveUpstreamSyncedAt": "2026-12-16T15:13:53.373Z",
+  "maxPinBumpedAt": "2026-12-17T10:52:31.427Z",
+  "liveUpstreamSyncedAt": "2026-12-17T10:52:31.321Z",
   "tarballReplacementAt": "2026-11-26T09:25:11.700Z"
 }

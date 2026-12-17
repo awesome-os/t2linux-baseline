@@ -1,18 +1,18 @@
 {
   "schema": "awesome-os.gravity-bump-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-16T15:14:22.202Z",
+  "generatedAt": "2026-12-17T10:53:11.460Z",
   "dampingFactor": 0.65,
   "totalTracked": 68,
   "bumpedCount": 1,
   "bumpedLibraries": [
     {
-      "pkg": "limine",
-      "repo": "limine-bootloader/limine",
-      "upstreamTag": "v12.12.0",
-      "upstreamVersion": "12.12.0",
-      "previousV11": "12.11.3",
-      "currentV11": "12.12.0",
+      "pkg": "fast_float",
+      "repo": "fastfloat/fast_float",
+      "upstreamTag": "v9.0.1",
+      "upstreamVersion": "9.0.1",
+      "previousV11": "9.0.0",
+      "currentV11": "9.0.1",
       "bumped": true
     }
   ],
