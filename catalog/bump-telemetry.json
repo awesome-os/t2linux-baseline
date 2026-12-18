@@ -1,18 +1,36 @@
 {
   "schema": "awesome-os.gravity-bump-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-17T10:53:11.460Z",
+  "generatedAt": "2026-12-18T10:27:08.605Z",
   "dampingFactor": 0.65,
   "totalTracked": 68,
-  "bumpedCount": 1,
+  "bumpedCount": 3,
   "bumpedLibraries": [
     {
-      "pkg": "fast_float",
-      "repo": "fastfloat/fast_float",
-      "upstreamTag": "v9.0.1",
-      "upstreamVersion": "9.0.1",
-      "previousV11": "9.0.0",
-      "currentV11": "9.0.1",
+      "pkg": "vulkan-headers",
+      "repo": "KhronosGroup/Vulkan-Headers",
+      "upstreamTag": "v1.4.372",
+      "upstreamVersion": "1.4.372",
+      "previousV11": "1.4.371",
+      "currentV11": "1.4.372",
+      "bumped": true
+    },
+    {
+      "pkg": "vulkan-loader",
+      "repo": "KhronosGroup/Vulkan-Loader",
+      "upstreamTag": "v1.4.372",
+      "upstreamVersion": "1.4.372",
+      "previousV11": "1.4.371",
+      "currentV11": "1.4.372",
+      "bumped": true
+    },
+    {
+      "pkg": "libjpeg-turbo",
+      "repo": "libjpeg-turbo/libjpeg-turbo",
+      "upstreamTag": "3.2.2",
+      "upstreamVersion": "3.2.2",
+      "previousV11": "3.2.1",
+      "currentV11": "3.2.2",
       "bumped": true
     }
   ],
@@ -21,9 +39,9 @@
     "totalLadybirdDeps": 49,
     "coveredInV11": 34,
     "overlapPercent": 69.39,
-    "raisedFromV11": 23,
+    "raisedFromV11": 24,
     "raisedFromLadybird": 0,
-    "equalAtMax": 11,
+    "equalAtMax": 10,
     "ladybirdCustomPins": 15
   }
 }

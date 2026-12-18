@@ -24130,7 +24130,7 @@
     {
       "name": "libjpeg-turbo",
       "category": "graphic",
-      "version": "3.2.1",
+      "version": "3.2.2",
       "license": "OpenSource",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -48258,7 +48258,7 @@
     {
       "name": "vulkan-headers",
       "category": "develop",
-      "version": "1.4.371",
+      "version": "1.4.372",
       "license": "OpenSource",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -48271,7 +48271,7 @@
     {
       "name": "vulkan-loader",
       "category": "develop",
-      "version": "1.4.371",
+      "version": "1.4.372",
       "license": "OpenSource",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -51103,7 +51103,7 @@
       "v11TreeUri": "cas://v11/trees/librdkafka@2.16.0"
     }
   ],
-  "maxPinBumpedAt": "2026-12-17T10:52:31.427Z",
-  "liveUpstreamSyncedAt": "2026-12-17T10:52:31.321Z",
+  "maxPinBumpedAt": "2026-12-18T10:26:32.898Z",
+  "liveUpstreamSyncedAt": "2026-12-18T10:26:32.812Z",
   "tarballReplacementAt": "2026-11-26T09:25:11.700Z"
 }
