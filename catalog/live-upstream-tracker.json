@@ -1,8 +1,8 @@
 {
   "schema": "awesome-os.live-upstream-tracker.v1",
-  "checkedAt": "2026-12-18T10:26:32.819Z",
+  "checkedAt": "2026-12-19T09:56:30.946Z",
   "totalTracked": 68,
-  "bumpedCount": 3,
+  "bumpedCount": 2,
   "libraries": [
     {
       "pkg": "linux",
@@ -259,11 +259,11 @@
     {
       "pkg": "protobuf",
       "repo": "protocolbuffers/protobuf",
-      "upstreamTag": "v37.0",
-      "upstreamVersion": "37.0",
+      "upstreamTag": "v37.1",
+      "upstreamVersion": "37.1",
       "previousV11": "37.0",
-      "currentV11": "37.0",
-      "bumped": false
+      "currentV11": "37.1",
+      "bumped": true
     },
     {
       "pkg": "icu4c",
@@ -378,18 +378,18 @@
       "repo": "KhronosGroup/Vulkan-Headers",
       "upstreamTag": "v1.4.372",
       "upstreamVersion": "1.4.372",
-      "previousV11": "1.4.371",
+      "previousV11": "1.4.372",
       "currentV11": "1.4.372",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "vulkan-loader",
       "repo": "KhronosGroup/Vulkan-Loader",
       "upstreamTag": "v1.4.372",
       "upstreamVersion": "1.4.372",
-      "previousV11": "1.4.371",
+      "previousV11": "1.4.372",
       "currentV11": "1.4.372",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "glslang",
@@ -423,9 +423,9 @@
       "repo": "libjpeg-turbo/libjpeg-turbo",
       "upstreamTag": "3.2.2",
       "upstreamVersion": "3.2.2",
-      "previousV11": "3.2.1",
+      "previousV11": "3.2.2",
       "currentV11": "3.2.2",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "libwebp",
@@ -565,11 +565,11 @@
     {
       "pkg": "cmake",
       "repo": "Kitware/CMake",
-      "upstreamTag": "v4.5.1",
-      "upstreamVersion": "4.5.1",
+      "upstreamTag": "v4.5.2",
+      "upstreamVersion": "4.5.2",
       "previousV11": "4.5.1",
-      "currentV11": "4.5.1",
-      "bumped": false
+      "currentV11": "4.5.2",
+      "bumped": true
     },
     {
       "pkg": "ninja",

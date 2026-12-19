@@ -1,36 +1,27 @@
 {
   "schema": "awesome-os.gravity-bump-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-18T10:27:08.605Z",
+  "generatedAt": "2026-12-19T09:56:57.436Z",
   "dampingFactor": 0.65,
   "totalTracked": 68,
-  "bumpedCount": 3,
+  "bumpedCount": 2,
   "bumpedLibraries": [
     {
-      "pkg": "vulkan-headers",
-      "repo": "KhronosGroup/Vulkan-Headers",
-      "upstreamTag": "v1.4.372",
-      "upstreamVersion": "1.4.372",
-      "previousV11": "1.4.371",
-      "currentV11": "1.4.372",
+      "pkg": "protobuf",
+      "repo": "protocolbuffers/protobuf",
+      "upstreamTag": "v37.1",
+      "upstreamVersion": "37.1",
+      "previousV11": "37.0",
+      "currentV11": "37.1",
       "bumped": true
     },
     {
-      "pkg": "vulkan-loader",
-      "repo": "KhronosGroup/Vulkan-Loader",
-      "upstreamTag": "v1.4.372",
-      "upstreamVersion": "1.4.372",
-      "previousV11": "1.4.371",
-      "currentV11": "1.4.372",
-      "bumped": true
-    },
-    {
-      "pkg": "libjpeg-turbo",
-      "repo": "libjpeg-turbo/libjpeg-turbo",
-      "upstreamTag": "3.2.2",
-      "upstreamVersion": "3.2.2",
-      "previousV11": "3.2.1",
-      "currentV11": "3.2.2",
+      "pkg": "cmake",
+      "repo": "Kitware/CMake",
+      "upstreamTag": "v4.5.2",
+      "upstreamVersion": "4.5.2",
+      "previousV11": "4.5.1",
+      "currentV11": "4.5.2",
       "bumped": true
     }
   ],
