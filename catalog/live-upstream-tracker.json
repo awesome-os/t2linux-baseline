@@ -1,8 +1,8 @@
 {
   "schema": "awesome-os.live-upstream-tracker.v1",
-  "checkedAt": "2026-12-19T09:56:30.946Z",
+  "checkedAt": "2026-12-20T10:00:01.971Z",
   "totalTracked": 68,
-  "bumpedCount": 2,
+  "bumpedCount": 4,
   "libraries": [
     {
       "pkg": "linux",
@@ -160,20 +160,20 @@
     {
       "pkg": "nghttp3",
       "repo": "ngtcp2/nghttp3",
-      "upstreamTag": "v1.19.0",
-      "upstreamVersion": "1.19.0",
+      "upstreamTag": "v1.20.0",
+      "upstreamVersion": "1.20.0",
       "previousV11": "1.19.0",
-      "currentV11": "1.19.0",
-      "bumped": false
+      "currentV11": "1.20.0",
+      "bumped": true
     },
     {
       "pkg": "ngtcp2",
       "repo": "ngtcp2/ngtcp2",
-      "upstreamTag": "v1.26.0",
-      "upstreamVersion": "1.26.0",
+      "upstreamTag": "v1.27.0",
+      "upstreamVersion": "1.27.0",
       "previousV11": "1.26.0",
-      "currentV11": "1.26.0",
-      "bumped": false
+      "currentV11": "1.27.0",
+      "bumped": true
     },
     {
       "pkg": "c-ares",
@@ -223,11 +223,11 @@
     {
       "pkg": "simdutf",
       "repo": "simdutf/simdutf",
-      "upstreamTag": "v9.5.1",
-      "upstreamVersion": "9.5.1",
+      "upstreamTag": "v9.6.0",
+      "upstreamVersion": "9.6.0",
       "previousV11": "9.5.1",
-      "currentV11": "9.5.1",
-      "bumped": false
+      "currentV11": "9.6.0",
+      "bumped": true
     },
     {
       "pkg": "fast_float",
@@ -261,9 +261,9 @@
       "repo": "protocolbuffers/protobuf",
       "upstreamTag": "v37.1",
       "upstreamVersion": "37.1",
-      "previousV11": "37.0",
+      "previousV11": "37.1",
       "currentV11": "37.1",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "icu4c",
@@ -313,11 +313,11 @@
     {
       "pkg": "libgit2",
       "repo": "libgit2/libgit2",
-      "upstreamTag": "v1.9.8",
-      "upstreamVersion": "1.9.8",
+      "upstreamTag": "v2.0.0",
+      "upstreamVersion": "2.0.0",
       "previousV11": "1.9.8",
-      "currentV11": "1.9.8",
-      "bumped": false
+      "currentV11": "2.0.0",
+      "bumped": true
     },
     {
       "pkg": "librdkafka",
@@ -567,9 +567,9 @@
       "repo": "Kitware/CMake",
       "upstreamTag": "v4.5.2",
       "upstreamVersion": "4.5.2",
-      "previousV11": "4.5.1",
+      "previousV11": "4.5.2",
       "currentV11": "4.5.2",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "ninja",

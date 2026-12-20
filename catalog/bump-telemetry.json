@@ -1,27 +1,45 @@
 {
   "schema": "awesome-os.gravity-bump-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-19T09:56:57.436Z",
+  "generatedAt": "2026-12-20T10:00:40.531Z",
   "dampingFactor": 0.65,
   "totalTracked": 68,
-  "bumpedCount": 2,
+  "bumpedCount": 4,
   "bumpedLibraries": [
     {
-      "pkg": "protobuf",
-      "repo": "protocolbuffers/protobuf",
-      "upstreamTag": "v37.1",
-      "upstreamVersion": "37.1",
-      "previousV11": "37.0",
-      "currentV11": "37.1",
+      "pkg": "nghttp3",
+      "repo": "ngtcp2/nghttp3",
+      "upstreamTag": "v1.20.0",
+      "upstreamVersion": "1.20.0",
+      "previousV11": "1.19.0",
+      "currentV11": "1.20.0",
       "bumped": true
     },
     {
-      "pkg": "cmake",
-      "repo": "Kitware/CMake",
-      "upstreamTag": "v4.5.2",
-      "upstreamVersion": "4.5.2",
-      "previousV11": "4.5.1",
-      "currentV11": "4.5.2",
+      "pkg": "ngtcp2",
+      "repo": "ngtcp2/ngtcp2",
+      "upstreamTag": "v1.27.0",
+      "upstreamVersion": "1.27.0",
+      "previousV11": "1.26.0",
+      "currentV11": "1.27.0",
+      "bumped": true
+    },
+    {
+      "pkg": "simdutf",
+      "repo": "simdutf/simdutf",
+      "upstreamTag": "v9.6.0",
+      "upstreamVersion": "9.6.0",
+      "previousV11": "9.5.1",
+      "currentV11": "9.6.0",
+      "bumped": true
+    },
+    {
+      "pkg": "libgit2",
+      "repo": "libgit2/libgit2",
+      "upstreamTag": "v2.0.0",
+      "upstreamVersion": "2.0.0",
+      "previousV11": "1.9.8",
+      "currentV11": "2.0.0",
       "bumped": true
     }
   ],
