@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "repo": "awesome-os/t2linux-baseline",
+  "triplet": "0.0.0-t7904e9aa.ed71af07.779aa495.0",
+  "legacyTag": "holo-linux-7.3.6",
+  "commit": "0769925e87da5acca8c0198997a6d834abfad3a9"
+}
