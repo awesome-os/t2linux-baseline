@@ -1,17 +1,17 @@
 {
   "schema": "awesome-os.live-upstream-tracker.v1",
-  "checkedAt": "2026-12-20T10:00:01.971Z",
+  "checkedAt": "2026-12-27T11:01:02.804Z",
   "totalTracked": 68,
-  "bumpedCount": 4,
+  "bumpedCount": 9,
   "libraries": [
     {
       "pkg": "linux",
       "repo": "torvalds/linux",
-      "upstreamTag": "v7.3",
-      "upstreamVersion": "7.3",
+      "upstreamTag": "v7.4",
+      "upstreamVersion": "7.4",
       "previousV11": "7.3.6",
-      "currentV11": "7.3.6",
-      "bumped": false
+      "currentV11": "7.4",
+      "bumped": true
     },
     {
       "pkg": "limine",
@@ -88,11 +88,11 @@
     {
       "pkg": "lz4",
       "repo": "lz4/lz4",
-      "upstreamTag": "v1.11.1",
-      "upstreamVersion": "1.11.1",
+      "upstreamTag": "v1.12.0",
+      "upstreamVersion": "1.12.0",
       "previousV11": "1.11.1",
-      "currentV11": "1.11.1",
-      "bumped": false
+      "currentV11": "1.12.0",
+      "bumped": true
     },
     {
       "pkg": "libdeflate",
@@ -106,20 +106,20 @@
     {
       "pkg": "libarchive",
       "repo": "libarchive/libarchive",
-      "upstreamTag": "v3.8.11",
-      "upstreamVersion": "3.8.11",
+      "upstreamTag": "v3.8.12",
+      "upstreamVersion": "3.8.12",
       "previousV11": "3.8.11",
-      "currentV11": "3.8.11",
-      "bumped": false
+      "currentV11": "3.8.12",
+      "bumped": true
     },
     {
       "pkg": "mimalloc",
       "repo": "microsoft/mimalloc",
-      "upstreamTag": "v3.7.2",
-      "upstreamVersion": "3.7.2",
+      "upstreamTag": "v3.7.3",
+      "upstreamVersion": "3.7.3",
       "previousV11": "3.7.2",
-      "currentV11": "3.7.2",
-      "bumped": false
+      "currentV11": "3.7.3",
+      "bumped": true
     },
     {
       "pkg": "liburing",
@@ -151,29 +151,29 @@
     {
       "pkg": "nghttp2",
       "repo": "nghttp2/nghttp2",
-      "upstreamTag": "v1.71.0",
-      "upstreamVersion": "1.71.0",
+      "upstreamTag": "v1.72.0",
+      "upstreamVersion": "1.72.0",
       "previousV11": "1.71.0",
-      "currentV11": "1.71.0",
-      "bumped": false
+      "currentV11": "1.72.0",
+      "bumped": true
     },
     {
       "pkg": "nghttp3",
       "repo": "ngtcp2/nghttp3",
       "upstreamTag": "v1.20.0",
       "upstreamVersion": "1.20.0",
-      "previousV11": "1.19.0",
+      "previousV11": "1.20.0",
       "currentV11": "1.20.0",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "ngtcp2",
       "repo": "ngtcp2/ngtcp2",
       "upstreamTag": "v1.27.0",
       "upstreamVersion": "1.27.0",
-      "previousV11": "1.26.0",
+      "previousV11": "1.27.0",
       "currentV11": "1.27.0",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "c-ares",
@@ -214,29 +214,29 @@
     {
       "pkg": "simdjson",
       "repo": "simdjson/simdjson",
-      "upstreamTag": "v5.4.1",
-      "upstreamVersion": "5.4.1",
+      "upstreamTag": "v5.6.0",
+      "upstreamVersion": "5.6.0",
       "previousV11": "5.4.1",
-      "currentV11": "5.4.1",
-      "bumped": false
+      "currentV11": "5.6.0",
+      "bumped": true
     },
     {
       "pkg": "simdutf",
       "repo": "simdutf/simdutf",
       "upstreamTag": "v9.6.0",
       "upstreamVersion": "9.6.0",
-      "previousV11": "9.5.1",
+      "previousV11": "9.6.0",
       "currentV11": "9.6.0",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "fast_float",
       "repo": "fastfloat/fast_float",
-      "upstreamTag": "v9.0.1",
-      "upstreamVersion": "9.0.1",
+      "upstreamTag": "v9.0.2",
+      "upstreamVersion": "9.0.2",
       "previousV11": "9.0.1",
-      "currentV11": "9.0.1",
-      "bumped": false
+      "currentV11": "9.0.2",
+      "bumped": true
     },
     {
       "pkg": "re2",
@@ -315,9 +315,9 @@
       "repo": "libgit2/libgit2",
       "upstreamTag": "v2.0.0",
       "upstreamVersion": "2.0.0",
-      "previousV11": "1.9.8",
+      "previousV11": "2.0.0",
       "currentV11": "2.0.0",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "librdkafka",
@@ -448,11 +448,11 @@
     {
       "pkg": "dav1d",
       "repo": "videolan/dav1d",
-      "upstreamTag": "1.5.5",
-      "upstreamVersion": "1.5.5",
+      "upstreamTag": "1.6.0",
+      "upstreamVersion": "1.6.0",
       "previousV11": "1.5.5",
-      "currentV11": "1.5.5",
-      "bumped": false
+      "currentV11": "1.6.0",
+      "bumped": true
     },
     {
       "pkg": "ffmpeg",
@@ -529,7 +529,7 @@
     {
       "pkg": "onednn",
       "repo": "oneapi-src/oneDNN",
-      "upstreamTag": "v3.15-pc",
+      "upstreamTag": "v3.15",
       "upstreamVersion": "3.15",
       "previousV11": null,
       "currentV11": null,
@@ -583,11 +583,11 @@
     {
       "pkg": "meson",
       "repo": "mesonbuild/meson",
-      "upstreamTag": "1.12.1",
-      "upstreamVersion": "1.12.1",
+      "upstreamTag": "1.13.1",
+      "upstreamVersion": "1.13.1",
       "previousV11": "1.12.1",
-      "currentV11": "1.12.1",
-      "bumped": false
+      "currentV11": "1.13.1",
+      "bumped": true
     },
     {
       "pkg": "pixman",

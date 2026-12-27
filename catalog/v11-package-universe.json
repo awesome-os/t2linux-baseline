@@ -8344,7 +8344,7 @@
     {
       "name": "dav1d",
       "category": "multimedia",
-      "version": "1.5.5",
+      "version": "1.6.0",
       "license": "BSD",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -11107,7 +11107,7 @@
     {
       "name": "fast_float",
       "category": "develop",
-      "version": "9.0.1",
+      "version": "9.0.2",
       "license": "APL MIT",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -21916,7 +21916,7 @@
     {
       "name": "libarchive",
       "category": "archiver",
-      "version": "3.8.11",
+      "version": "3.8.12",
       "license": "BSD",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -27841,7 +27841,7 @@
     {
       "name": "linux",
       "category": "kernel",
-      "version": "7.3.6",
+      "version": "7.4",
       "license": "GPL",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -29017,7 +29017,7 @@
     {
       "name": "lz4",
       "category": "archiver",
-      "version": "1.11.1",
+      "version": "1.12.0",
       "license": "BSD",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -30108,7 +30108,7 @@
     {
       "name": "meson",
       "category": "develop",
-      "version": "1.12.1",
+      "version": "1.13.1",
       "license": "APL",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -30321,7 +30321,7 @@
     {
       "name": "mimalloc",
       "category": "develop",
-      "version": "3.7.2",
+      "version": "3.7.3",
       "license": "MIT",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -32511,7 +32511,7 @@
     {
       "name": "nghttp2",
       "category": "network",
-      "version": "1.71.0",
+      "version": "1.72.0",
       "license": "BSD",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -42742,7 +42742,7 @@
     {
       "name": "simdjson",
       "category": "textproc",
-      "version": "5.4.1",
+      "version": "5.6.0",
       "license": "APL",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -51103,7 +51103,7 @@
       "v11TreeUri": "cas://v11/trees/librdkafka@2.16.0"
     }
   ],
-  "maxPinBumpedAt": "2026-12-20T10:00:02.059Z",
-  "liveUpstreamSyncedAt": "2026-12-20T10:00:01.964Z",
+  "maxPinBumpedAt": "2026-12-27T11:01:02.904Z",
+  "liveUpstreamSyncedAt": "2026-12-27T11:01:02.797Z",
   "tarballReplacementAt": "2026-11-26T09:25:11.700Z"
 }
