@@ -1,8 +1,8 @@
 {
   "schema": "awesome-os.live-upstream-tracker.v1",
-  "checkedAt": "2026-12-28T12:55:05.453Z",
+  "checkedAt": "2026-12-29T12:10:50.925Z",
   "totalTracked": 68,
-  "bumpedCount": 1,
+  "bumpedCount": 0,
   "libraries": [
     {
       "pkg": "linux",
@@ -171,9 +171,9 @@
       "repo": "ngtcp2/ngtcp2",
       "upstreamTag": "v1.27.1",
       "upstreamVersion": "1.27.1",
-      "previousV11": "1.27.0",
+      "previousV11": "1.27.1",
       "currentV11": "1.27.1",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "c-ares",

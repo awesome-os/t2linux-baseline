@@ -1,21 +1,11 @@
 {
   "schema": "awesome-os.gravity-bump-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-28T12:55:40.512Z",
+  "generatedAt": "2026-12-29T12:11:18.867Z",
   "dampingFactor": 0.65,
   "totalTracked": 68,
-  "bumpedCount": 1,
-  "bumpedLibraries": [
-    {
-      "pkg": "ngtcp2",
-      "repo": "ngtcp2/ngtcp2",
-      "upstreamTag": "v1.27.1",
-      "upstreamVersion": "1.27.1",
-      "previousV11": "1.27.0",
-      "currentV11": "1.27.1",
-      "bumped": true
-    }
-  ],
+  "bumpedCount": 0,
+  "bumpedLibraries": [],
   "totalUniversePackages": 5078,
   "maxVersionLockSummary": {
     "totalLadybirdDeps": 49,
