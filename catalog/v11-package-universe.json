@@ -27301,7 +27301,7 @@
     {
       "name": "liburing",
       "category": "filesystem",
-      "version": "2.15",
+      "version": "2.16",
       "license": "LGPL MIT",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -51103,7 +51103,7 @@
       "v11TreeUri": "cas://v11/trees/librdkafka@2.16.0"
     }
   ],
-  "maxPinBumpedAt": "2026-12-29T12:10:51.028Z",
-  "liveUpstreamSyncedAt": "2026-12-29T12:10:50.918Z",
+  "maxPinBumpedAt": "2026-12-30T11:41:22.816Z",
+  "liveUpstreamSyncedAt": "2026-12-30T11:41:22.717Z",
   "tarballReplacementAt": "2026-11-26T09:25:11.700Z"
 }

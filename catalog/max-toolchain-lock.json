@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.max-toolchain-lock.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-29T12:11:18.811Z",
+  "generatedAt": "2026-12-30T11:42:07.272Z",
   "totalToolchains": 26,
   "resolvedCount": 26,
   "toolchains": [
@@ -289,8 +289,10 @@
       "stableTag": "php-8.6.1",
       "stableCommit": "0d720c4cbf659b2b50c996c7d0557752ff376815",
       "stableTree": "cf04c3cd17218db46e8e626a6e329df31c5960c6",
-      "maxUpstream": "8.6.1",
-      "upstreamLatestTag": "php-8.6.1",
+      "maxUpstream": "8.6.2RC1",
+      "upstreamLatestTag": "php-8.6.2RC1",
+      "maxUpstreamCommit": "d5c4a06aa9b5f1750eaf31ec78ea1f8e2f7e4622",
+      "maxUpstreamTree": "9c992fc4cb2953f0fb8cf5a4f46f589473be617a",
       "source": "github-release"
     },
     {
@@ -373,10 +375,10 @@
       "stableTag": "3.14.5",
       "stableCommit": "5c0d316d3a95d591473122071ac829c1b04b2d23",
       "stableTree": "e6d1fa7cb54663ff01c9618b18b3f65b9fe8cfac",
-      "maxUpstream": "3.15.0-307.0.dev",
-      "upstreamLatestTag": "3.15.0-307.0.dev",
-      "maxUpstreamCommit": "7d74a02f9221b58863c6979f2f693a43eaa5b586",
-      "maxUpstreamTree": "33762e3c80e0fc0a0473723f74771b294bcc311f",
+      "maxUpstream": "3.15.0-311.0.dev",
+      "upstreamLatestTag": "3.15.0-311.0.dev",
+      "maxUpstreamCommit": "18add4b929c8377240f9a609fcd715e087b760a8",
+      "maxUpstreamTree": "2cebd3b8529cbfafd5c45fbd41931670ce08e940",
       "source": "github-tags"
     }
   ]
