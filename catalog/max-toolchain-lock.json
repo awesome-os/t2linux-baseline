@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.max-toolchain-lock.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-30T11:42:07.272Z",
+  "generatedAt": "2026-12-31T12:02:39.848Z",
   "totalToolchains": 26,
   "resolvedCount": 26,
   "toolchains": [
@@ -15,10 +15,10 @@
       "stableTag": "v26.15.1",
       "stableCommit": "941629326e97614302fbb7094fc4881da338ca26",
       "stableTree": "d6c4d3fc3006f67986d41fc4a4cf661b8e8d868f",
-      "maxUpstream": "27.0.0-alpha.0.5.0",
-      "upstreamLatestTag": "v27.0.0-alpha.0.5.0",
-      "maxUpstreamCommit": "e2e18f1361c00075edd0f4e5865ac8ac9cb28803",
-      "maxUpstreamTree": "a5a4720a9e80399b30b7c85149e43f75a5f66480",
+      "maxUpstream": "27.0.0-alpha.0.6.0",
+      "upstreamLatestTag": "v27.0.0-alpha.0.6.0",
+      "maxUpstreamCommit": "37cd311d603895eb0ca0c457dc2bde5252d7cfaf",
+      "maxUpstreamTree": "d5de3c40b293918115cf8a65cd3b4f2b47909ef7",
       "source": "github-tags"
     },
     {
@@ -59,10 +59,10 @@
       "stableTag": "v12.31.0",
       "stableCommit": "ba4752a02a0f2d7a7f28dc3faa09b410ba2706ad",
       "stableTree": "d1b59cff76f2c166f99f5bd76090afe3e049c379",
-      "maxUpstream": "13.0.0-alpha.0",
-      "upstreamLatestTag": "v13.0.0-alpha.0",
-      "maxUpstreamCommit": "2da3d42394b4f709b01708bb50ef1c9da0981405",
-      "maxUpstreamTree": "1fc672215ff34f6e019b698262ed283b9e2f26ff",
+      "maxUpstream": "13.0.0-alpha.1",
+      "upstreamLatestTag": "v13.0.0-alpha.1",
+      "maxUpstreamCommit": "ce09dddd2ecba17eed3c10363dbd0eff02d63cbe",
+      "maxUpstreamTree": "ae016dfecb7a23dda68eb60c86a755c1a3f2902e",
       "source": "github-release"
     },
     {
@@ -375,10 +375,10 @@
       "stableTag": "3.14.5",
       "stableCommit": "5c0d316d3a95d591473122071ac829c1b04b2d23",
       "stableTree": "e6d1fa7cb54663ff01c9618b18b3f65b9fe8cfac",
-      "maxUpstream": "3.15.0-311.0.dev",
-      "upstreamLatestTag": "3.15.0-311.0.dev",
-      "maxUpstreamCommit": "18add4b929c8377240f9a609fcd715e087b760a8",
-      "maxUpstreamTree": "2cebd3b8529cbfafd5c45fbd41931670ce08e940",
+      "maxUpstream": "3.15.0-316.0.dev",
+      "upstreamLatestTag": "3.15.0-316.0.dev",
+      "maxUpstreamCommit": "9c805d3065d5f0ba6890aeb9f5d10fa9d867756c",
+      "maxUpstreamTree": "1508dfd60100f08c23cf6d4916eb8241718b9219",
       "source": "github-tags"
     }
   ]

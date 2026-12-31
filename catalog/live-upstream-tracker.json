@@ -1,8 +1,8 @@
 {
   "schema": "awesome-os.live-upstream-tracker.v1",
-  "checkedAt": "2026-12-30T11:41:22.725Z",
+  "checkedAt": "2026-12-31T12:02:11.110Z",
   "totalTracked": 68,
-  "bumpedCount": 1,
+  "bumpedCount": 0,
   "libraries": [
     {
       "pkg": "linux",
@@ -126,9 +126,9 @@
       "repo": "axboe/liburing",
       "upstreamTag": "liburing-2.16",
       "upstreamVersion": "2.16",
-      "previousV11": "2.15",
+      "previousV11": "2.16",
       "currentV11": "2.16",
-      "bumped": true
+      "bumped": false
     },
     {
       "pkg": "libffi",

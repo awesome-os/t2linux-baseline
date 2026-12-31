@@ -1,21 +1,11 @@
 {
   "schema": "awesome-os.gravity-bump-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-30T11:42:07.327Z",
+  "generatedAt": "2026-12-31T12:02:39.915Z",
   "dampingFactor": 0.65,
   "totalTracked": 68,
-  "bumpedCount": 1,
-  "bumpedLibraries": [
-    {
-      "pkg": "liburing",
-      "repo": "axboe/liburing",
-      "upstreamTag": "liburing-2.16",
-      "upstreamVersion": "2.16",
-      "previousV11": "2.15",
-      "currentV11": "2.16",
-      "bumped": true
-    }
-  ],
+  "bumpedCount": 0,
+  "bumpedLibraries": [],
   "totalUniversePackages": 5078,
   "maxVersionLockSummary": {
     "totalLadybirdDeps": 49,
