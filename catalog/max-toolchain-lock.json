@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.max-toolchain-lock.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2026-12-31T12:02:39.848Z",
+  "generatedAt": "2027-01-01T12:25:21.669Z",
   "totalToolchains": 26,
   "resolvedCount": 26,
   "toolchains": [
@@ -327,14 +327,14 @@
       "name": "ruby.wasm",
       "ecosystemGroup": "polyglot-wasi",
       "repo": "ruby/ruby.wasm",
-      "upstreamTag": "2.11.1",
-      "maxVersion": "2.11.1",
-      "maxStable": "2.11.1",
-      "stableTag": "2.11.1",
-      "stableCommit": "94aaddb8bb32d93658ee5bfa8cb912ed1b8a7666",
-      "stableTree": "99082b494409347413cabd9e642a74dc4aa81d27",
-      "maxUpstream": "2.11.1",
-      "upstreamLatestTag": "2.11.1",
+      "upstreamTag": "2.11.3",
+      "maxVersion": "2.11.3",
+      "maxStable": "2.11.3",
+      "stableTag": "2.11.3",
+      "stableCommit": "004a8fc479f880dddf23ab17ffd1cfe532d8af28",
+      "stableTree": "62ca48bb68d0689f0f4ea9b2692d30e9db760241",
+      "maxUpstream": "2.11.3",
+      "upstreamLatestTag": "2.11.3",
       "source": "github-release"
     },
     {
@@ -375,10 +375,10 @@
       "stableTag": "3.14.5",
       "stableCommit": "5c0d316d3a95d591473122071ac829c1b04b2d23",
       "stableTree": "e6d1fa7cb54663ff01c9618b18b3f65b9fe8cfac",
-      "maxUpstream": "3.15.0-316.0.dev",
-      "upstreamLatestTag": "3.15.0-316.0.dev",
-      "maxUpstreamCommit": "9c805d3065d5f0ba6890aeb9f5d10fa9d867756c",
-      "maxUpstreamTree": "1508dfd60100f08c23cf6d4916eb8241718b9219",
+      "maxUpstream": "3.15.0-318.0.dev",
+      "upstreamLatestTag": "3.15.0-318.0.dev",
+      "maxUpstreamCommit": "9b92869dc3b1dc252fb5e750e4e239f25c976b60",
+      "maxUpstreamTree": "05937a64d3bb66a8da87d0d08d158f7afa49aeb7",
       "source": "github-tags"
     }
   ]
