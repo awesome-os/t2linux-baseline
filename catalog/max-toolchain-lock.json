@@ -1,7 +1,7 @@
 {
   "schema": "awesome-os.max-toolchain-lock.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2027-01-01T12:25:21.669Z",
+  "generatedAt": "2027-01-02T11:14:49.645Z",
   "totalToolchains": 26,
   "resolvedCount": 26,
   "toolchains": [
@@ -375,10 +375,10 @@
       "stableTag": "3.14.5",
       "stableCommit": "5c0d316d3a95d591473122071ac829c1b04b2d23",
       "stableTree": "e6d1fa7cb54663ff01c9618b18b3f65b9fe8cfac",
-      "maxUpstream": "3.15.0-318.0.dev",
-      "upstreamLatestTag": "3.15.0-318.0.dev",
-      "maxUpstreamCommit": "9b92869dc3b1dc252fb5e750e4e239f25c976b60",
-      "maxUpstreamTree": "05937a64d3bb66a8da87d0d08d158f7afa49aeb7",
+      "maxUpstream": "3.15.0-319.0.dev",
+      "upstreamLatestTag": "3.15.0-319.0.dev",
+      "maxUpstreamCommit": "ae0b362ad5aaded7745bdbb3637db1a9226a3a1c",
+      "maxUpstreamTree": "eb4517e6ee0500a90fbff7573c45b66e3682a4db",
       "source": "github-tags"
     }
   ]

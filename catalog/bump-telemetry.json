@@ -1,27 +1,18 @@
 {
   "schema": "awesome-os.gravity-bump-telemetry.v1",
   "abiMagic": "0x33564742",
-  "generatedAt": "2027-01-01T12:25:21.714Z",
+  "generatedAt": "2027-01-02T11:14:49.691Z",
   "dampingFactor": 0.65,
   "totalTracked": 68,
-  "bumpedCount": 2,
+  "bumpedCount": 1,
   "bumpedLibraries": [
     {
-      "pkg": "limine",
-      "repo": "limine-bootloader/limine",
-      "upstreamTag": "v12.13.0",
-      "upstreamVersion": "12.13.0",
-      "previousV11": "12.12.0",
-      "currentV11": "12.13.0",
-      "bumped": true
-    },
-    {
-      "pkg": "simdjson",
-      "repo": "simdjson/simdjson",
-      "upstreamTag": "v5.6.1",
-      "upstreamVersion": "5.6.1",
-      "previousV11": "5.6.0",
-      "currentV11": "5.6.1",
+      "pkg": "simdutf",
+      "repo": "simdutf/simdutf",
+      "upstreamTag": "v9.7.0",
+      "upstreamVersion": "9.7.0",
+      "previousV11": "9.6.0",
+      "currentV11": "9.7.0",
       "bumped": true
     }
   ],

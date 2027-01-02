@@ -42755,7 +42755,7 @@
     {
       "name": "simdutf",
       "category": "textproc",
-      "version": "9.6.0",
+      "version": "9.7.0",
       "license": "OpenSource",
       "mode": "v11-cas-cross",
       "tarballs": [
@@ -51103,7 +51103,7 @@
       "v11TreeUri": "cas://v11/trees/librdkafka@2.16.0"
     }
   ],
-  "maxPinBumpedAt": "2027-01-01T12:24:52.174Z",
-  "liveUpstreamSyncedAt": "2027-01-01T12:24:52.096Z",
+  "maxPinBumpedAt": "2027-01-02T11:14:20.009Z",
+  "liveUpstreamSyncedAt": "2027-01-02T11:14:19.937Z",
   "tarballReplacementAt": "2026-11-26T09:25:11.700Z"
 }
